@@ -34,17 +34,16 @@ def save_processed_tokens(tokens, output_path):
     with open(output_path, 'w', encoding='utf-8') as file:
         file.write(" ".join(tokens))
 
-# --- Example Usage ---
 if __name__ == "__main__":
     input_file = "sample.txt"
     output_file = "cleaned_output.txt"
     
-    # Create a dummy file for demonstration purposes
+#dummy file
     with open(input_file, 'w', encoding='utf-8') as f:
         f.write("Test Test Tes.")
         
     try:
-        # Run pipeline
+        # Run 
         print("Reading file...")
         raw_data = load_text_file(input_file)
         
